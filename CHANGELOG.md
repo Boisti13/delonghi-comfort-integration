@@ -5,6 +5,8 @@ original releases.
 
 ## Unreleased
 
+## v0.2.1 — 2027-01-01
+
 ### Fixed
 - **Login failed with "list index out of range"** (philm5's issues #10,
   #11): De'Longhi's consent page now writes the consent signature in double
