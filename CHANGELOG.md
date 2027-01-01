@@ -5,6 +5,11 @@ original releases.
 
 ## Unreleased
 
+### Fixed
+- **Login failed with "list index out of range"** (philm5's issues #10,
+  #11): De'Longhi's consent page now writes the consent signature in double
+  quotes, and the code only looked for single quotes. Either is accepted now.
+
 ## v0.2.0 — 2026-10-29
 
 First release of the maintained fork.
